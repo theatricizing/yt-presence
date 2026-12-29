@@ -12,7 +12,7 @@ if errorlevel 1 (
   exit /b 1
 )
 
-for %%B in (Google\Chrome Microsoft\Edge) do (
+for %%B in (Google\Chrome Microsoft\Edge Chromium) do (
   reg add "HKCU\Software\%%B\NativeMessagingHosts\com.aero.yt_presence" /ve /t REG_SZ /d "%~dp0host\com.aero.yt_presence.json" /f >nul
 )
 

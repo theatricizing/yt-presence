@@ -2,7 +2,7 @@
 
 Shows the YouTube video you're watching as your Discord status.
 
-Works on Windows with Chrome or Edge and the Discord desktop app.
+Works on Windows with Chrome, Edge or Chromium and the Discord desktop app.
 
 ## Setup
 

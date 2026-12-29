@@ -1,4 +1,5 @@
 const HOST = 'com.aero.yt_presence'
+const CREDIT = 'yt-presence, by aero!'
 
 let port = null
 let current = null
@@ -44,13 +45,11 @@ function toActivity(video) {
     type: 3, // watching
     status_display_type: 2, // show the title in the member list, not the app name
     details: trim(video.title),
-    assets: {
-      large_image: `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`,
-      large_text: 'yt-presence, by aero!' // shows up as the third line
-    },
+    // the small profile card only shows two lines, so the credit goes next to the channel
+    state: trim(video.channel ? `${video.channel} · ${CREDIT}` : CREDIT),
+    assets: { large_image: `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` },
     buttons: [{ label: 'Watch on YouTube', url: `https://www.youtube.com/watch?v=${video.id}` }]
   }
-  if (video.channel) activity.state = trim(video.channel)
   if (!video.live) {
     activity.timestamps = {
       start: video.start,
