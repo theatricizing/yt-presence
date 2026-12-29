@@ -1,16 +1,26 @@
 {
   "manifest_version": 3,
   "name": "yt-presence",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Sends the YouTube video you're watching to Discord",
-  "host_permissions": ["http://127.0.0.1/*"],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuaha2F0hRXrW+D/5kWxVtHBpJ51UT1B0tFbhhrS7K022Ke+5PNO0maMtX3mLhMaQgu9c35Reik1R9ljCGQbZ9zy8BKL3tebiPDxK/8ML+OA8qvFa/2gWMby7BMJ0lmC7XGLNvq9D55aKo/w2b/UyYK21kMh6C595fN1Iwi1vx+TkUTvXuSdpa91pzi2P6cAkuTb1UYW7l8OvgO+XQdD9ogUdM47JI6CdV8HMhvGuyY8ZgHMSn6TrtVu8+kT6KVYd6kPrpDsnz4F49sCfpTnpQyMfnYOzPUTehVEcuSj9S4lWKh2Vv4FzHRenn8bjUfUnBrhNfdV07tJM4vQ3ByqFdwIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "yt-presence"
+  },
   "background": {
     "service_worker": "background.js"
   },
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/*"],
-      "js": ["content.js"]
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
     }
   ]
 }

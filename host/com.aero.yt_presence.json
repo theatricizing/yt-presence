@@ -1,0 +1,9 @@
+{
+  "name": "com.aero.yt_presence",
+  "description": "Passes the current YouTube video on to Discord",
+  "path": "yt-presence.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://haincfnidbkjdmnnjlnalbcnejabdepm/"
+  ]
+}
